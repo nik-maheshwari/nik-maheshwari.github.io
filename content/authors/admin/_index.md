@@ -20,12 +20,12 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Senior Manager, AI & Data
+role: Founding Data Scientist
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
-  - name: EY Ireland
-    url: https://www.ey.com/en_ie/
+  - name: Illumia
+    url: https://www.illumiatech.com/
 
 # Social network links
 # Need to use another icon? Simply download the SVG icon to your `assets/media/icons/` folder.
@@ -37,8 +37,6 @@ profiles:
     url: https://www.linkedin.com/in/drnikunj/
   - icon: brands/github
     url: https://www.github.com/nik-maheshwari
-  - icon: brands/instagram
-    url: https://www.instagram.com/drnikunjmaheshwari
 
 interests:
   - Generative AI
@@ -142,8 +140,6 @@ languages:
 ---
 
 ## About Me
-
-⭐**On a career break in Melbourne/SE Asia**⭐
 
 Nik is an accomplished data scientist/solution architect with over 9 years of experience in hands-on experience, and leading and managing data science teams. He has proven track record of delivering high impact data science and analytics use cases (think Covid modelling, policy evaluations) that enable strategic transformation goals. He is adept at designing, developing and implementing analytics-as-a-service (AaaS) solutions that maximize the value of data. He has worked in several large-scale domains such as government, life sciences, advanced manufacturing, healthcare, food, and bioinformatics. His previous solutions have won Project of the Year Award or are commercially licensed.
 

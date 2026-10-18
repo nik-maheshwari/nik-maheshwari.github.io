@@ -20,7 +20,7 @@ sections:
       # Show a call-to-action button under your biography? (optional)
       button:
         text: Download my CV
-        url: uploads/resume.pdf
+        url: uploads/NikunjMaheshwari_CV.pdf
       css_class: system #dark
       # Avatar customization
       avatar:
